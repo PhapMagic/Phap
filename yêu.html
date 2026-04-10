@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Gửi cậu 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .card {
+        background: white;
+        width: 600px;
+        max-width: 90%;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        text-align: left;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    h2 {
+        text-align: center;
+        color: #ff4d6d;
+    }
+
+    p {
+        line-height: 1.7;
+        color: #333;
+        white-space: pre-line;
+    }
+
+    .heart {
+        position: absolute;
+        color: #ff4d6d;
+        animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+        0% {transform: translateY(0) scale(1);}
+        100% {transform: translateY(-900px) scale(1.6);}
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>💖 Gửi cậu 💖</h2>
+
+<p>
+Cậu à,
+
+Tớ đã nghĩ khá lâu về việc phải bắt đầu bức thư này như thế nào, vì thật sự tớ có rất nhiều điều muốn nói với cậu. Nhưng rồi tớ nhận ra, dù viết kiểu gì đi nữa thì điều quan trọng nhất vẫn là: tớ yêu cậu rất nhiều.
+
+Cậu đến với cuộc đời tớ một cách rất tự nhiên, không ồn ào, không quá đặc biệt lúc ban đầu, nhưng lại dần dần trở thành một phần mà tớ không thể thiếu. Từ khi có cậu, những ngày bình thường của tớ không còn nhàm chán nữa. Tớ bắt đầu mong chờ những tin nhắn, những cuộc trò chuyện, hay chỉ đơn giản là sự hiện diện của cậu. Có những lúc chẳng cần nói gì nhiều, chỉ cần biết cậu vẫn ở đó là tớ đã thấy yên tâm rồi.
+
+Ở bên cậu, tớ cảm thấy mình được là chính mình. Tớ không cần phải tỏ ra mạnh mẽ khi mệt mỏi, không cần phải giấu đi những lúc yếu đuối. Cậu khiến tớ cảm thấy an toàn, theo một cách rất nhẹ nhàng mà sâu sắc.
+
+Tớ không biết tương lai sẽ ra sao, cũng không dám hứa trước những điều quá lớn lao. Nhưng điều tớ chắc chắn là hiện tại, tớ thật lòng muốn ở bên cậu. Tớ muốn cùng cậu đi qua những ngày vui vẻ, và cả những lúc không vui.
+
+Nếu có lúc nào đó tớ vô tình làm cậu buồn, tớ mong cậu đừng im lặng. Hãy nói với tớ, để tớ có thể hiểu và ở bên cậu đúng cách hơn.
+
+Cảm ơn cậu vì đã đến, và vì đã ở lại trong cuộc đời tớ theo cách dịu dàng nhất.
+
+Tớ yêu cậu, hy vọng tụi mình sẽ đến được với nhau.
+</p>
+</div>
+
+<script>
+function createHeart() {
+const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHeart, 250);
+</script>
+
+</body>
+</html>
